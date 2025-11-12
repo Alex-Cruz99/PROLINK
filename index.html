@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PROLINK | Página oficial</title>
+    <meta name="description" content="PROLINK: landing page estática responsive para presentar servicios y contacto." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --bg: #0f172a;
+        --card: #111827;
+        --muted: #94a3b8;
+        --text: #e5e7eb;
+        --brand: #7c3aed;
+        --brand-2: #22d3ee;
+        --ring: rgba(124, 58, 237, .35);
+      }
+      *{box-sizing:border-box}
+      html,body{height:100%}
+      body{margin:0;background:radial-gradient(1200px 800px at 90% -10%,rgba(124,58,237,.15),transparent 60%),radial-gradient(1000px 600px at -10% 10%,rgba(34,211,238,.12),transparent 60%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto;line-height:1.6}
+      a{color:var(--brand);text-decoration:none}
+      a:hover{text-decoration:underline}
+      .container{max-width:1100px;margin:0 auto;padding:0 20px}
+      header{position:sticky;top:0;backdrop-filter:saturate(180%) blur(10px);background:rgba(15,23,42,.6);border-bottom:1px solid rgba(255,255,255,.06);z-index:40}
+      .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+      .logo{display:flex;gap:10px;align-items:center;font-weight:800;letter-spacing:.4px}
+      .logo .dot{width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2))}
+      .nav a{color:var(--text);opacity:.9;margin-left:16px;font-weight:600}
+      .btn{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,rgba(124,58,237,.15),rgba(34,211,238,.10));color:var(--text);font-weight:700;box-shadow:0 0 0 0 var(--ring);transition:transform .2s ease, box-shadow .2s ease}
+      .btn:hover{transform:translateY(-1px);box-shadow:0 10px 30px -10px var(--ring)}
+      .hero{padding:80px 0 30px}
+      .hero h1{font-size:clamp(32px,6vw,56px);line-height:1.1;margin:0 0 16px;background:linear-gradient(135deg,#fff, #c7d2fe 30%, #a5f3fc 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+      .hero p{max-width:700px;color:var(--muted);font-size:clamp(16px,2.5vw,18px)}
+      .hero .cta{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+      .badge{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(124,58,237,.4);padding:6px 10px;border-radius:999px;color:#c4b5fd;background:rgba(124,58,237,.12);font-weight:700;font-size:12px}
+      .grid{display:grid;gap:20px}
+      .features{padding:30px 0}
+      .features .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+      .card{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.06);border-radius:20px;padding:18px}
+      .card h3{margin:8px 0 6px}
+      .card p{color:var(--muted);margin:0}
+      .showcase{padding:10px 0 40px}
+      .showcase .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+      .shot{aspect-ratio:16/10;border-radius:16px;border:1px solid rgba(255,255,255,.08);background:linear-gradient(135deg,rgba(124,58,237,.08),rgba(34,211,238,.08));}
+      .section-title{display:flex;align-items:center;justify-content:space-between;margin:16px 0 14px}
+      .section-title h2{margin:0;font-size:clamp(22px,3.5vw,28px)}
+      .contact{padding:30px 0 80px}
+      form{display:grid;gap:12px}
+      input, textarea{padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:#0b1220;color:var(--text)}
+      textarea{min-height:120px;resize:vertical}
+      footer{border-top:1px solid rgba(255,255,255,.06);color:var(--muted);padding:24px 0 60px}
+      .pill{display:inline-block;padding:6px 10px;border-radius:999px;border:1px dashed rgba(255,255,255,.2);font-size:12px}
+      @media (max-width:900px){.features .grid,.showcase .grid{grid-template-columns:1fr}}
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <div class="logo"><span class="dot"></span> PROLINK</div>
+        <nav>
+          <a href="#servicios">Servicios</a>
+          <a href="#portafolio">Portafolio</a>
+          <a href="#contacto">Contacto</a>
+          <a class="btn" href="#contacto">Cotizar</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <span class="badge">✨ Nuevo • Sitio moderno y rápido</span>
+        <h1>Impulsa PROLINK con un sitio web <em>claro</em>, <em>rápido</em> y <em>bonito</em>.</h1>
+        <p>
+          Presenta tus servicios, muestra tu portafolio y recibe contactos en un sitio de una sola página. Es
+          totalmente responsive y fácil de editar.
+        </p>
+        <div class="cta">
+          <a class="btn" href="#servicios">Ver servicios</a>
+          <a class="btn" href="#contacto">Hablar ahora</a>
+        </div>
+      </section>
+
+      <section id="servicios" class="features container">
+        <div class="section-title">
+          <h2>Servicios</h2>
+          <span class="pill">Personalizables</span>
+        </div>
+        <div class="grid">
+          <div class="card">
+            <span class="pill">Diseño</span>
+            <h3>Landing Page</h3>
+            <p>Una página elegante para captar clientes potenciales y explicar tu propuesta de valor.</p>
+          </div>
+          <div class="card">
+            <span class="pill">Desarrollo</span>
+            <h3>Web Corporativa</h3>
+            <p>Sitio informativo con secciones de servicios, equipo, preguntas frecuentes y contacto.</p>
+          </div>
+          <div class="card">
+            <span class="pill">e‑Commerce</span>
+            <h3>Tienda Online</h3>
+            <p>Catálogo, carrito y pagos (Stripe/PayPal) listos para vender en línea.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="portafolio" class="showcase container">
+        <div class="section-title">
+          <h2>Portafolio</h2>
+          <span class="pill">Trabajos recientes</span>
+        </div>
+        <div class="grid">
+          <div class="shot"></div>
+          <div class="shot"></div>
+          <div class="shot"></div>
+        </div>
+      </section>
+
+      <section id="contacto" class="contact container">
+        <div class="section-title">
+          <h2>Contacto</h2>
+          <span class="pill">Respuesta en 24h</span>
+        </div>
+        <form onsubmit="event.preventDefault(); alert('¡Gracias! Te contactaremos pronto.'); this.reset();">
+          <input type="text" name="nombre" placeholder="Tu nombre" required>
+          <input type="email" name="email" placeholder="Correo electrónico" required>
+          <textarea name="mensaje" placeholder="Cuéntanos qué necesitas" required></textarea>
+          <button class="btn" type="submit">Enviar mensaje</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div>© <span id="y"></span> PROLINK. Hecho con cariño.</div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('y').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
